@@ -1,106 +1,28 @@
- Hi,I'm Shruti Srivastava
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=shruti01-bit"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=shruti01-bit&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=shruti01-bit&mode=dark&v=2026-11-11" width="100%" alt="Shruti Srivastava's repositories as an aquarium" />
+</picture></a>
 
-### Software Developer | AI Enthusiast | Continuous Learner
+<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-Building practical applications, exploring emerging technologies, and continuously improving my technical skills.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=shruti01-bit&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=shruti01-bit&mode=dark&v=2026-11-11" width="100%" alt="About Shruti Srivastava: Learn.Build.Break.Fix.Repeat" />
+</picture>
 
+<a href="https://github.com/Shruti01-bit/AI-Chatbot"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=shruti01-bit&i=0&r=AI-Chatbot&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=shruti01-bit&i=0&r=AI-Chatbot&mode=dark&v=2026-11-11" width="49%" alt="AI-Chatbot: A simple AI-powered chatbot built using FastAPI, Groq API, and Llama 3.3 70B." /></picture></a> <a href="https://github.com/Shruti01-bit/AI_Interview_App"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=shruti01-bit&i=1&r=AI_Interview_App&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=shruti01-bit&i=1&r=AI_Interview_App&mode=dark&v=2026-11-11" width="49%" alt="AI_Interview_App: An AI Interview app using React and FastAPI" /></picture></a>
+<a href="https://github.com/Shruti01-bit/healthcare-inventory-dashboard"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=shruti01-bit&i=2&r=healthcare-inventory-dashboard&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=shruti01-bit&i=2&r=healthcare-inventory-dashboard&mode=dark&v=2026-11-11" width="49%" alt="healthcare-inventory-dashboard: " /></picture></a> <a href="https://github.com/Shruti01-bit/IPL-CAPSTONE-PROJECT"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=shruti01-bit&i=3&r=IPL-CAPSTONE-PROJECT&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=shruti01-bit&i=3&r=IPL-CAPSTONE-PROJECT&mode=dark&v=2026-11-11" width="49%" alt="IPL-CAPSTONE-PROJECT: Performed Exploratory Data Analysis (EDA) on IPL match data to identify trends and patterns in team performance, toss decisions, match outcomes, top run-scorers, and bowling figures. " /></picture></a>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=shruti01-bit&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=shruti01-bit&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, Jupyter Notebook, JavaScript, TypeScript, CSS, HTML" />
+</picture>
 
-##  About Me
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=shruti01-bit&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-log?username=shruti01-bit&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
--  Currently working in an AI startup, gaining hands-on experience with real-world applications.
--  Working with Python, FastAPI, React and PostgreSQL.
--  Interested in AI-powered applications, backend development and software quality.
--  Exploring Cloud Computing, AWS and DevOps fundamentals.
--  Learning Data Analytics, SQL, Advanced Excel and Power BI.
--  Exploring Software Testing, API Testing and Automation.
--  Always curious about learning new technologies and solving real-world problems.
+<a href="https://github.com/shruti01-bit">GitHub</a>
 
----
-
-##  Tech Stack & Tools
-
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Development & Backend
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
-
-### AI & Data
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-### Testing & Development Tools
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-##  Currently Learning
-
--  **Cloud Computing:** AWS fundamentals, EC2, S3, IAM and cloud architecture.
-- **DevOps:** Docker, deployment and CI/CD fundamentals.
--  **Data Analytics:** Advanced Excel, Power BI, SQL and data visualization.
--  **Software Testing:** Manual testing, API testing, Pytest and Playwright.
--  **AI Development:** LLMs, API integrations and AI-powered applications.
-
----
-
-##  Featured Projects
-
-###  AI Interview App
-An AI-powered interview platform built using Python, FastAPI, React and Groq. Includes resume processing and AI-generated interview questions.
-
-###  Research IQ
-An AI-powered research application focused on backend development, API integration and intelligent information retrieval.
-
-### Smart Dash
-An interactive data analytics application built using Python, Streamlit and Pandas for exploring and visualizing datasets.
-
-### CCure Pro
-A task assignment and progress tracking application designed to manage institutions, modules and team activities.
-
----
-
-##  What I'm Interested In
-
-- Building scalable and reliable applications.
-- Exploring AI and emerging technologies.
-- Software Quality Assurance and Automation.
-- Cloud infrastructure and DevOps.
-- Data Analytics and business intelligence.
-
----
-
-##  Let's Connect
-
-I'm always open to learning, collaborating and connecting with people working on interesting technology projects.
-
--  LinkedIn: [Connect with me] www.linkedin.com/in/shruti-srivastva
--  GitHub: [Explore my repositories] https://github.com/Shruti01-bit
-
-
-
-<!--
-**Shruti01-bit/Shruti01-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shruti01-bit">GitSkins</a></sub>
